@@ -20,6 +20,16 @@
     />
     <Carousel label="Recent projects">
       <ProjectCard
+        projectId="lockbox-and-keychain"
+        image="/img/adhoc-lockbox-keychain-cover.png"
+        title="Lockbox + Keychain"
+        subtitle="Secrets store + key management service"
+        description="Two separate products that work together or on their own. Lockbox keeps your app's secrets, API keys, and config encrypted until it needs them at run time. Keychain holds the keys that protect them, rooted in AWS KMS, and never lets them leave."
+        techStack={["nodejs", "docker", "aws KMS", "react"]}
+        on:click={() => openModal("lockbox-and-keychain")}
+      />
+
+      <ProjectCard
         projectId="verify"
         image="/img/ad-hoc-verify-promocard.png"
         imgClass="img-contain"

@@ -15,6 +15,27 @@
   }
 
   const projects: Record<string, ProjectData> = {
+    "lockbox-and-keychain": {
+      title: "Lockbox + Keychain",
+      tagline:
+        "A secrets store and a key management service: two products, one chain of trust.",
+      description: [
+        "Every application has secrets: database passwords, API tokens, private keys. Most end up in a .env file, a CI variable, or a shared password manager, protected by whatever key happens to be nearby. Ad‑Hoc Lockbox and Ad‑Hoc Keychain split that problem in two. Lockbox stores the secrets. Keychain holds the keys that protect them. They are separate products with separate deployments, databases, and permissions, so a breach of one is not a breach of both. Each one works on its own, and Lockbox is simply Keychain's first customer.",
+        "Lockbox is a multi‑tenant secret store for applications. An app authenticates with a scoped, revocable API key and reads or writes named secrets over a JSON API, or through the Node and PHP client libraries. Every value is encrypted with its own AES‑256‑GCM data key and bound to its exact organization, app, secret, and version, so a stolen row can't be replayed anywhere else. Values are versioned and never overwritten, and each secret picks how its data key is protected: by a shared server key, by its organization's own key, by a passphrase only the caller knows, or by an app's public key, in which case only the holder of the private key can read it.",
+        "Keychain is a small key management service in the spirit of AWS KMS. Keys are created inside it and never leave. Callers send data to encrypt or decrypt, request data keys for their own envelope encryption, and re‑encrypt old ciphertexts onto rotated key versions. The root of trust is a single AWS KMS key held in FIPS‑validated hardware, wrapping a master key per tenant, which in turn wraps every named key. Every API call, Lockbox's included, lands in a hash‑chained, append‑only audit log, so tampering with history is detectable. Organizations, invitations, roles, and a React admin UI round out both products. It's the Creative Ad‑Hoc Solutions approach applied to security: well‑understood primitives, clear boundaries, and nothing clever where boring will do.",
+      ],
+      images: ["/img/adhoc-lockbox-keychain-cover.png"],
+      links: [
+        {
+          text: "Lockbox site at adhoclockbox.com",
+          url: "https://adhoclockbox.com?from=creativeadhocsolutions-project-card",
+        },
+        {
+          text: "Keychain site at adhockeychain.com",
+          url: "https://adhockeychain.com?from=creativeadhocsolutions-project-card",
+        },
+      ],
+    },
     vision: {
       title: "Ad-Hoc Vision",
       tagline: "Facial Recognition Prototype",

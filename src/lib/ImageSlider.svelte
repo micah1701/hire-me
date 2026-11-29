@@ -23,8 +23,10 @@
       <img src={image} alt="{alt} screenshot {i + 1}" class:active={i === currentIndex} />
     {/each}
   </div>
-  <button class="slider-nav prev font-pixel" on:click={prev} aria-label="Previous image">&#10094;</button>
-  <button class="slider-nav next font-pixel" on:click={next} aria-label="Next image">&#10095;</button>
+  {#if images.length > 1}
+    <button class="slider-nav prev font-pixel" on:click={prev} aria-label="Previous image">&#10094;</button>
+    <button class="slider-nav next font-pixel" on:click={next} aria-label="Next image">&#10095;</button>
+  {/if}
 </div>
 
 <style>
