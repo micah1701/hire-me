@@ -189,7 +189,7 @@
         </p>
         <div class="resume-cta-buttons">
           <RetroButton
-            href="/Micah_Murray_Senior_Web_Engineer.pdf"
+            href="/Micah_Murray_Full_Stack_Engineer.pdf"
             variant="primary"
             download
             on:click={trackResumeDownload}
