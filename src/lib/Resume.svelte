@@ -20,7 +20,7 @@
 
   function trackResumeDownload() {
     window.analytics?.trackDownload(
-      "/Micah_Murray_Senior_Web_Engineer.pdf",
+      "/Micah_Murray_Full_Stack_Engineer.pdf",
       "Resume Download",
     );
   }
@@ -192,17 +192,19 @@
             href="/Micah_Murray_Senior_Web_Engineer.pdf"
             variant="primary"
             download
-            on:click={trackResumeDownload}>Download as PDF ↓</RetroButton
+            on:click={trackResumeDownload}
           >
+            Download as PDF ↓
+          </RetroButton>
         </div>
 
         <p>
-          <a href="https://linkedin.com/in/micahmurray" target="_blank"
-            >linkedin.com/in/micahmurray</a
-          ><br />
-          <a href="https://github.com/micah1701" target="_blank"
-            >github.com/micah1701</a
-          >
+          <a href="https://linkedin.com/in/micahmurray" target="_blank">
+            linkedin.com/in/micahmurray
+          </a><br />
+          <a href="https://github.com/micah1701" target="_blank">
+            github.com/micah1701
+          </a>
         </p>
       </div>
     </div>
