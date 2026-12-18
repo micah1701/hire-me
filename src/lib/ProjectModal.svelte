@@ -1,6 +1,6 @@
 <script lang="ts">
   import { createEventDispatcher } from "svelte";
-  import ImageSlider from "./ImageSlider.svelte";
+  import ImageSlider, { type Slide } from "./ImageSlider.svelte";
 
   export let projectId: string;
 
@@ -10,11 +10,31 @@
     title: string;
     tagline?: string;
     description: string[];
-    images: string[];
+    images: Slide[];
     links?: { text: string; url: string }[];
   }
 
   const projects: Record<string, ProjectData> = {
+    docchain: {
+      title: "Doc Chain",
+      tagline: "A quality management system with records you can prove.",
+      description: [
+        "Regulated manufacturers live and die by their paperwork. An FDA auditor or ISO registrar doesn't just want to see the current procedure; they want to know who approved it, what it said the day they signed, who was trained on it, and that nobody quietly edited it afterward. Doc Chain is a quality management system built around that last question. It covers document control, change control, quality events, and CAPA for teams working to FDA 21 CFR Part 11, ISO 13485, and ISO 9001.",
+        "Most of the design exists to prove records weren't changed. Rows are never updated or deleted: a revision is a new version, and a retirement is a new status. Every change lands in a per-tenant, hash-chained ledger that is sealed into signed blocks using hybrid post-quantum signatures, so tampering with history is detectable long after the fact. Part 11 electronic signatures are bound to the exact content that was signed, and stored files are encrypted at rest, with Ad-Hoc Keychain available as the key provider and Ad-Hoc Lockbox supplying secrets at startup.",
+        "It runs as multi-tenant SaaS or as a dedicated single-tenant instance from the same build, on a TypeScript stack: a Hono API with hand-written SQL, a React web app, and Postgres with row-level security doing the access control. Business rules live in the database, where they can't be skipped, and Playwright drives the full browser test suite. Same Creative Ad-Hoc Solutions instinct, pointed at compliance: boring, well-understood primitives, arranged so the audit trail takes care of itself.",
+      ],
+      images: [
+        "/img/docchain-social-card.jpg",
+        // Paste the YouTube video ID here once the demo is uploaded.
+        { youtube: "" },
+      ],
+      links: [
+        {
+          text: "live site at docchain.app",
+          url: "https://docchain.app?from=creativeadhocsolutions-project-card",
+        },
+      ],
+    },
     "lockbox-and-keychain": {
       title: "Lockbox + Keychain",
       tagline:

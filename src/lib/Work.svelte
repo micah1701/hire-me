@@ -20,6 +20,16 @@
     />
     <Carousel label="Recent projects">
       <ProjectCard
+        projectId="docchain"
+        image="/img/docchain-social-card.jpg"
+        title="Doc Chain"
+        subtitle="Quality management for regulated manufacturers"
+        description="Document control, change control, quality events, and CAPA with Part 11 electronic signatures. Every record lands in a hash-chained, post-quantum ledger, so you can prove nothing was changed after the fact."
+        techStack={["react", "typescript", "supabase", "playwright"]}
+        on:click={() => openModal("docchain")}
+      />
+
+      <ProjectCard
         projectId="lockbox-and-keychain"
         image="/img/adhoc-lockbox-keychain-cover.png"
         title="Lockbox + Keychain"
