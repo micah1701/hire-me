@@ -51,9 +51,9 @@
   <div class="nav-container">
     <a href="#top" class="brand" on:click={(e) => scrollToSection(e, "top")}>
       <img src="/logo.png" alt="Creative Ad-Hoc Solutions" class="brand-logo" />
-      <span class="brand-wordmark font-mono"
-        >Micah Murray<br />is Creative Ad-Hoc Solutions</span
-      >
+      <span class="brand-wordmark font-mono">
+        Micah Murray<br />is Creative Ad-Hoc Solutions
+      </span>
     </a>
 
     <div
@@ -68,10 +68,17 @@
     </div>
 
     <nav class="nav-links font-mono" class:active={menuOpen}>
-      <a href="#projects" on:click={(e) => scrollToSection(e, "projects")}>Projects</a>
+      <a href="#projects" on:click={(e) => scrollToSection(e, "projects")}>
+        Projects
+      </a>
       <a href="#about" on:click={(e) => scrollToSection(e, "about")}>About</a>
       <a href="#hire" on:click={(e) => scrollToSection(e, "hire")}>Hire</a>
-      <a href="#plain-english" on:click={(e) => scrollToSection(e, "plain-english")}>Plain English</a>
+      <a
+        href="#plain-english"
+        on:click={(e) => scrollToSection(e, "plain-english")}
+      >
+        Plain-English
+      </a>
       <!-- <a href="#skills" on:click={(e) => scrollToSection(e, "skills")}>Stack</a> -->
       <RetroButton href="#resume" variant="primary">Résumé</RetroButton>
     </nav>
