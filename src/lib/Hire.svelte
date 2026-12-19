@@ -15,7 +15,7 @@
       kickerColor: "var(--arcade-teal)",
       title: "Full-time role",
       description:
-        "Senior full-stack developer or application architect. I show up for the boring parts too: planning, code review, mentoring, and the long-term structure that keeps a codebase alive.",
+        "Senior full-stack developer or application architect. I'm happy to do the \"boring\" parts too: planning, code review, mentoring, and the long-term structure that keeps a codebase healthy long after launch.",
       accent: "teal",
     },
     {
@@ -23,7 +23,7 @@
       kickerColor: "var(--arcade-blue)",
       title: "Contract & freelance",
       description:
-        "Scoped builds under the Creative Ad-Hoc Solutions name: APIs, integrations, internal tools, dashboards, and the app nobody else wants to inherit. Fixed scope, plain English, no agency markup.",
+        "Scoped builds under the Creative Ad-Hoc Solutions name, such as APIs, integrations, internal tools, dashboards, and that one app nobody else wants to inherit. You get a fixed scope, explanations in plain English, and no agency markup.",
       accent: "blue",
     },
     {
@@ -31,7 +31,7 @@
       kickerColor: "var(--arcade-pink)",
       title: "Rescue missions",
       description:
-        "Something inherited, undocumented, and on fire. Reverse engineering, bug triage, and migrations off whatever the last developer left behind. My favorite kind of puzzle.",
+        "Something inherited, undocumented, and (possibly) on fire. I'll reverse engineer it, triage the bugs, and migrate you off whatever the last developer left behind. It is, honestly, my favorite kind of puzzle.",
       accent: "pink",
     },
   ];

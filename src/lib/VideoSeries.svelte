@@ -14,13 +14,14 @@
   ];
 </script>
 
-<section id="my-work" class="videos-section">
+<section id="plain-english" class="videos-section">
   <div class="videos-container">
-    <SectionHeading kicker="Plain english" title="What would you say you actually do?" color="blue" />
+    <SectionHeading kicker="Plain English" title="What would you say you actually do?" color="blue" />
     <p class="videos-intro">
-      I'll admit it — I can ramble on in tech jargon and lose people fast. So here's the
-      plain-English version instead: short videos, each under a minute, that walk through a
-      real problem and how I solved it, minus the boring technical explanation.
+      I'll admit, I can ramble on in tech jargon and lose people fast. So if you're not a
+      developer (or just don't want the lecture), here's the plain-English version: short
+      videos, each under a minute, that walk through a real problem and how I solved it, minus
+      the boring technical explanation.
     </p>
 
     <Carousel label="Plain-English videos" accent="var(--arcade-blue)">

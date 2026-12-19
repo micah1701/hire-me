@@ -4,7 +4,7 @@
   import Hire from './lib/Hire.svelte';
   import VideoSeries from './lib/VideoSeries.svelte';
   import Work from './lib/Work.svelte';
-  import Skills from './lib/Skills.svelte';
+  // import Skills from './lib/Skills.svelte'; // "The Stack" section, hidden for now
   import About from './lib/About.svelte';
   import Resume from './lib/Resume.svelte';
   import Contact from './lib/Contact.svelte';
@@ -29,12 +29,13 @@
 
 <Header />
 <Hero />
-<Hire />
-<VideoSeries />
 <Work on:openModal={(e) => openModal(e.detail)} />
-<Skills />
 <About />
+<Hire />
 <Resume />
+<VideoSeries />
+<!-- "The Stack" section, hidden for now to shorten the page. Uncomment (and the import above) to bring it back. -->
+<!-- <Skills /> -->
 <Contact />
 <Footer />
 

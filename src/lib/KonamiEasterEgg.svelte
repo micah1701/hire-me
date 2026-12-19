@@ -30,7 +30,7 @@
       </p>
       <p class="font-pixel gradient-text" style="font-size: 22px; line-height: 1.6; margin: 0 0 24px;">30 extra lives</p>
       <p style="color: var(--arcade-text); line-height: 1.7; font-size: 17px; margin: 0 0 28px;">
-        You found the Konami code. Nobody who doesn't read footers gets this far — mention it in your first email
+        You found the Konami code. Nobody who doesn't read footers gets this far, so mention it in your first email
         and I'll assume we're going to get along.
       </p>
       <button type="button" class="cheat-close font-mono" on:click={() => (cheat = false)}>Continue</button>

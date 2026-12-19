@@ -1,6 +1,6 @@
 <footer class="site-footer font-mono">
   <div class="footer-inner">
-    <span>© 2026 Creative Ad-Hoc Solutions — that's me, Micah Murray.</span>
+    <span>© 2026 Creative Ad-Hoc Solutions (that's me, Micah Murray).</span>
     <span class="footer-links">
       <a href="/privacy.html">Privacy</a>
       <a href="/terms.html">Terms</a>

@@ -5,7 +5,7 @@
 <section id="contact" class="contact-section">
   <p class="kicker" style="justify-content: center; display: flex;">Multiplayer</p>
   <h2 class="font-pixel contact-title">Let's connect</h2>
-  <p class="contact-lead">If you need a developer who can plan, build, and adapt, I'd love to hear from you.</p>
+  <p class="contact-lead">Whether it's a full-time role, a contract, or just a question about one of the projects above, I'd like to hear from you.</p>
 
   <div class="contact-links font-mono">
     <a href="https://linkedin.com/in/micahmurray" target="_blank" rel="noopener noreferrer" class="contact-link">

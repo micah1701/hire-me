@@ -214,18 +214,19 @@
         >
       </h1>
       <p class="hero-lead">
-        23 years of building things that work and fixing things that didn't. I
-        architect, build, and problem-solve for the cloud with a focus on
-        clarity, planning, and
+        I've been building for the web professionally for 23 years, long
+        enough to have written plenty of things that work and fixed a lot more
+        that didn't. I plan, architect, and build for the cloud, and when the
+        obvious answer doesn't fit, I come up with
         <strong style="color: #ffffff;">creative ad-hoc solutions</strong>.
       </p>
       <p class="hero-sub">
-        Actively looking for a permanent senior full-stack role. Also taking on
-        contract and freelance builds while waiting for the right full-time
-        position.
+        I'm looking for a permanent senior full-stack role. In the meantime,
+        I'm also taking on contract and freelance work, so if you have a
+        project that needs building (or rescuing), I'm available.
       </p>
       <div class="hero-ctas">
-        <RetroButton href="#my-work" variant="primary">Press Start</RetroButton>
+        <RetroButton href="#projects" variant="primary">Press Start</RetroButton>
         <RetroButton href="#resume" variant="outline">Select Resume</RetroButton
         >
       </div>

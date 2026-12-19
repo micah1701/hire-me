@@ -8,22 +8,23 @@
     <div>
       <SectionHeading kicker="Character bio" title="About me" color="teal" />
       <p class="about-p">
-        I've been developing for the web since the late '90s, through every major shift in technology. My
-        specialty isn't just knowing the tools — it's knowing how to plan and apply them effectively, balancing
-        long-term structure with creative problem-solving.
+        I've been developing for the web since the late '90s and have worked through every major shift in how
+        it gets built. Knowing the tools matters, of course, but where I'm most useful is in planning how to
+        apply them, balancing the long-term structure a system needs with the creative problem-solving a
+        deadline usually demands.
       </p>
       <p class="about-p">
-        I call my approach <em class="about-em">Creative Ad-Hoc Solutions</em>: smart, pragmatic fixes that work
-        and scale. It's the name on the domain, the invoices, and the side projects — but there's no agency
-        behind it. It's me.
+        I call that approach <em class="about-em">Creative Ad-Hoc Solutions</em>: practical fixes that work now
+        and still hold up as things grow. It's the name on the domain, the invoices, and the side projects, but
+        there's no agency behind it. It's just me.
       </p>
       <p class="about-p">
-        Most recently I spent six years building manufacturing, compliance, and integration systems for a
+        Most recently, I spent six years building manufacturing, compliance, and integration systems for a
         pharmaceutical manufacturer, where "it mostly works" was never an acceptable answer to an auditor.
       </p>
     </div>
     <div class="about-stats">
-      <StatCard number="23 yrs" color="teal" description="Shipping for the web professionally — agencies, non-profits, banks, and regulated manufacturing." />
+      <StatCard number="23 yrs" color="teal" description="Building for the web professionally, for agencies, non-profits, banks, and regulated manufacturing." />
       <div class="about-photo">
         <img
           src="/img/IT-consultant-headshot.png"

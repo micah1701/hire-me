@@ -150,8 +150,9 @@
     </p>
     <h2 class="font-pixel resume-cta-title">Ready when you are</h2>
     <p class="resume-cta-lead">
-      If you need a developer who can plan, build, and adapt — for a team or for
-      a single stubborn project — I'd like to hear about it.
+      If you need a developer who can plan it, build it, and adapt when the
+      plan changes, whether for a team or for one stubborn project, I'd like
+      to hear about it.
     </p>
   </div>
 
